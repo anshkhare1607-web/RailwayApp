@@ -1,0 +1,180 @@
+{
+  "trains": [
+    {
+      "id": 1,
+      "trainNumber": "12951",
+      "trainName": "Mumbai Rajdhani",
+      "rating": 4.5,
+      "departureTime": "16:55",
+      "departureStation": "NDLS",
+      "arrivalTime": "08:10",
+      "arrivalStation": "BCT",
+      "duration": "15h 15m",
+      "daysOfWeek": ["M", "T", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "2A",
+      "fares": {
+        "1A": 3265,
+        "3A": 1665,
+        "SL": 565
+      },
+      "trainType": "Superfast"
+    },
+    {
+      "id": 2,
+      "trainNumber": "22121",
+      "trainName": "LTT Superfast",
+      "rating": 4.3,
+      "departureTime": "20:10",
+      "departureStation": "NDLS",
+      "arrivalTime": "11:37",
+      "arrivalStation": "LTT",
+      "duration": "15h 20m",
+      "daysOfWeek": ["M", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "3A",
+      "fares": {
+        "2S": 1450,
+        "3A": 1080,
+        "SL": 915
+      },
+      "trainType": "Express"
+    },
+    {
+      "id": 3,
+      "trainNumber": "12259",
+      "trainName": "Duronto Express",
+      "rating": 4.7,
+      "departureTime": "22:45",
+      "departureStation": "NDLS",
+      "arrivalTime": "10:05",
+      "arrivalStation": "BCT",
+      "duration": "11h 20m",
+      "daysOfWeek": ["M", "T", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "2A",
+      "fares": {
+        "1A": 3550,
+        "2A": 2060,
+        "3A": 1400
+      },
+      "trainType": "Duronto"
+    },
+    {
+      "id": 4,
+      "trainNumber": "12002",
+      "trainName": "Habibganj Shatabdi",
+      "rating": 4.8,
+      "departureTime": "06:00",
+      "departureStation": "NDLS",
+      "arrivalTime": "14:25",
+      "arrivalStation": "HBJ",
+      "duration": "8h 25m",
+      "daysOfWeek": ["M", "T", "W", "T", "F", "S"],
+      "date": "25 May 2024",
+      "initialClass": "CC",
+      "fares": {
+        "EC": 1910,
+        "CC": 955
+      },
+      "trainType": "Superfast"
+    },
+    {
+      "id": 5,
+      "trainNumber": "12034",
+      "trainName": "BCT Shatabdi",
+      "rating": 4.6,
+      "departureTime": "06:15",
+      "departureStation": "NDLS",
+      "arrivalTime": "14:40",
+      "arrivalStation": "BCT",
+      "duration": "8h 25m",
+      "daysOfWeek": ["T", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "CC",
+      "fares": {
+        "EC": 2100,
+        "CC": 1050
+      },
+      "trainType": "Superfast"
+    },
+    {
+      "id": 6,
+      "trainNumber": "11078",
+      "trainName": "Jhelum Express",
+      "rating": 3.9,
+      "departureTime": "11:20",
+      "departureStation": "NDLS",
+      "arrivalTime": "03:10",
+      "arrivalStation": "LTT",
+      "duration": "15h 50m",
+      "daysOfWeek": ["M", "T", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "3A",
+      "fares": {
+        "2A": 1150,
+        "3A": 810,
+        "SL": 360
+      },
+      "trainType": "Express"
+    },
+    {
+      "id": 7,
+      "trainNumber": "22120",
+      "trainName": "Tejas Express",
+      "rating": 4.9,
+      "departureTime": "15:25",
+      "departureStation": "LTT",
+      "arrivalTime": "21:30",
+      "arrivalStation": "BCT",
+      "duration": "6h 5m",
+      "daysOfWeek": ["T", "W", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "CC",
+      "fares": {
+        "EV": 2300,
+        "CC": 1150
+      },
+      "trainType": "Superfast"
+    },
+    {
+      "id": 8,
+      "trainNumber": "12904",
+      "trainName": "Golden Temple ML",
+      "rating": 4.2,
+      "departureTime": "07:20",
+      "departureStation": "ASR",
+      "arrivalTime": "05:05",
+      "arrivalStation": "BCT",
+      "duration": "21h 45m",
+      "daysOfWeek": ["M", "T", "W", "T", "F", "S", "S"],
+      "date": "25 May 2024",
+      "initialClass": "3A",
+      "fares": {
+        "1A": 3100,
+        "2A": 1810,
+        "3A": 1260,
+        "SL": 480
+      },
+      "trainType": "Express"
+    }
+  ],
+  "savedPassengers": [
+    {
+      "id": 1,
+      "name": "Daniya",
+      "age": "21",
+      "gender": "Female",
+      "berthPreference": "Lower",
+      "mealPreference": "Non Veg"
+    },
+    {
+      "id": 2,
+      "name": "Ansh",
+      "age": "24",
+      "gender": "Male",
+      "berthPreference": "Upper Berth",
+      "mealPreference": "No Preference"
+    }
+  ]
+}

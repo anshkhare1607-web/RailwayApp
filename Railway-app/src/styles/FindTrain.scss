@@ -1,0 +1,190 @@
+$bg-dark: #0f111a;
+$card-bg: #151a28;
+$input-bg: #1e2436;
+$text-main: #ffffff;
+$text-muted: #94a3b8;
+$primary-btn: #6366f1;
+$primary-hover: #4f46e5;
+$highlight: #4ade80;
+$border-color: #2e364f;
+
+body {
+  background-image: url(https://images8.alphacoders.com/711/711692.jpg) ;
+  background-size: cover;
+  color: $text-main;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.page-container {
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+.hero-section {
+  margin-bottom: 30px;
+  
+  .main-title {
+    font-size: 32px;
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    
+    .highlight {
+      color: $highlight;
+    }
+  }
+  
+  .subtitle {
+    color: $text-muted;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+.find-form {
+  background-color: $card-bg;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  .form-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+  }
+
+  .input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    
+    label {
+      font-size: 12px;
+      color: $text-muted;
+      margin-bottom: 8px;
+    }
+
+    input, select {
+      background-color: $input-bg;
+      border: 1px solid $border-color;
+      color: $text-main;
+      padding: 14px 15px;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      width: 100%;
+      box-sizing: border-box;
+
+      &:focus {
+        border-color: $primary-btn;
+      }
+      
+      &::placeholder {
+        color: $text-main;
+        font-weight: bold;
+      }
+    }
+    
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(1);
+      cursor: pointer;
+    }
+  }
+
+  .swap-icon {
+    width: 35px;
+    height: 35px;
+    background-color: $input-bg;
+    border: 1px solid $border-color;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: $text-main;
+    font-size: 14px;
+    margin-top: 20px; 
+    flex-shrink: 0;
+  }
+
+  .search-btn {
+    background-color: $primary-btn;
+    color: $text-main;
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 5px;
+
+    &:hover {
+      background-color: $primary-hover;
+    }
+  }
+}
+
+.routes-section{
+    margin-top: 20px;
+    background-color: $bg-dark;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 15px;
+
+    p{
+        font-size: small;
+    }
+}
+
+.routes-body{
+    display: flex;
+    justify-content: space-between; 
+}
+.routes{
+    background-color: $card-bg;
+    padding: 0px 10px;
+    border-radius: 15px;
+    margin-left: 5px;
+}
+.routes-header{
+    display: flex;
+    gap:415px;
+
+    p{
+        color:blue;
+    }
+}
+
+.footer{
+    margin-top: -10px;
+    background-color: $bg-dark;
+    padding: 20px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+
+    div{
+      padding: 0px 20px;
+      border-radius: 20px;
+      
+    }
+    p{
+      margin-top: -10px;
+      font-size: small;
+      text-align: right;
+    }
+    h3{
+      font-size: small;
+    }
+}
